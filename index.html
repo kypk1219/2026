@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>방파제의 2026년</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Grandiflora+One&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* 검은 책상 위 종이 인쇄물. 검정, 종이, 잉크 파랑, 끈 빨강 */
+:root{--paper:#eeeeea;--ink:#0d0d0d;--blue:#1b3fe0;--red:#e3262e;--wine:#c2131d;--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 -.17'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:#000;color:var(--paper);font:16px/1.7 "Instrument Serif","Gowun Batang","AppleMyungjo",serif;word-break:keep-all;overflow-x:clip}
+button{appearance:none;border:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+h2{font:400 clamp(38px,8vw,72px)/1.1 "Instrument Serif","Grandiflora One",serif;margin:0;-webkit-text-stroke:.45px}
+.p{background:var(--g),var(--paper);color:var(--ink)}
+.hint{color:#a5a5a0;font-size:15px;margin:10px 0 0}
+section{max-width:1180px;margin:auto;padding:clamp(72px,11vw,140px) max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#top{position:relative;padding-top:clamp(20px,3vw,40px);text-align:center}
+h1{position:relative;z-index:2;margin:0;font:400 min(47vw,520px)/.74 "Instrument Serif",serif;letter-spacing:-.045em;color:#fff;mix-blend-mode:difference;pointer-events:none}
+#lp{container-type:inline-size;display:block;position:relative;width:min(94vw,720px);aspect-ratio:1;margin:clamp(-46px,-4vw,-14px) auto 0;border-radius:50%;touch-action:pan-y;animation:in 1.8s cubic-bezier(.15,.8,.2,1)}
+#lp.back{transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{transform:rotate(-250deg)}}
+#lp::before{content:"";position:absolute;inset:1.6%;border:1px solid #0d0d0d55;border-radius:50%}
+#lp::after{content:"";position:absolute;inset:47%;border-radius:50%;background:#000}
+#lp>*{position:absolute;left:0;right:0}
+#lp .a{top:9.5%;font-size:max(13px,2.4cqw);line-height:1}
+#lp .n{top:12.500%;font:400 9cqw/1 "Grandiflora One",serif;-webkit-text-stroke:.45px}
+#lp ol{top:22.500%;list-style:none;margin:0 auto;padding:0;width:80%}
+#lp li{display:grid;grid-template-columns:9cqw minmax(0,1fr) auto;height:4.2cqw;align-items:center;border-bottom:1px solid #0d0d0d66;font-size:max(12.500px,2.75cqw);line-height:1;text-align:left;white-space:nowrap}
+#lp li:nth-child(6){margin-bottom:6.4cqw}
+#lp li:nth-child(1),#lp li:nth-child(12){margin-inline:3cqw}
+#lp .t{top:81%;font-size:7.4cqw;line-height:1}
+#lp .b{top:89.500%;font-size:max(13px,2.4cqw);line-height:1}
+</style>
+<section id="top">
+<h1>2026</h1>
+<button id="lp" class="p" type="button" aria-label="LP 돌리기. 월별로 가장 많이 읽힌 글과 그달의 조회수가 적혀 있다">
+<span class="a">Onz, Postype</span><span class="n">방파제</span>
+<ol id="tr"></ol>
+<span class="t">326,011</span><span class="b">12 months</span></button>
+<p class="hint">달마다 제일 많이 읽힌 글과 그달의 조회수. 판은 돌아가요.</p>
+</section>
+
+<style>
+#sum{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 7vw;align-items:start}
+#rc{position:relative;width:min(100%,400px);margin:auto;padding:36px 26px 54px;color:var(--blue);rotate:-2.500deg;font-size:18px;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px))}
+#rc h2{font-size:46px;text-align:center}
+#rc>p{text-align:center;margin:4px 0 24px;font-size:16px}
+dl{margin:0;border-top:1px solid;padding-top:12px}
+dl div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+dd{margin:0;font-size:23px}
+dl .tt{border-top:1px solid;margin-top:14px;padding-top:12px}.tt dd{font-size:54px;line-height:1.1}
+@media(max-width:760px){#sum{grid-template-columns:minmax(0,1fr)}}
+#say{align-self:end}
+</style>
+<section id="sum">
+<div id="rc" class="p"><h2>영수증</h2><p>2026. 1. 1. ~ 12. 31.</p>
+<dl><div><dt>올해 쓴 글</dt><dd>25</dd></div><div><dt>좋아요</dt><dd>8,618</dd></div><div><dt>댓글, 후기</dt><dd>557</dd></div><div><dt>스크랩</dt><dd>3,542</dd></div>
+<div class="tt"><dt>구독자</dt><dd>6,096</dd></div></dl></div>
+<div id="say"><h2>많이 읽힌<br>다섯 편</h2><p class="hint">태그를 누르면 뒤집혀요.</p></div>
+</section>
+
+<style>
+#tags{display:flex;flex-wrap:wrap;justify-content:center;gap:34px 14px;padding-top:0;margin-top:-40px;perspective:1400px}
+.hang{position:relative;width:calc(50% - 8px);max-width:206px;padding-top:58px;transform-origin:50% 0;animation:sw 5s ease-in-out infinite alternate}
+@keyframes sw{from{rotate:-2deg}to{rotate:2.500deg}}
+.hang::before{content:"";position:absolute;z-index:3;top:0;left:calc(50% - 7px);width:14px;height:76px;border:2px solid var(--red);border-radius:7px;pointer-events:none}
+.tag{display:block;position:relative;width:100%;aspect-ratio:5/8;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+.tag[aria-pressed=true]{transform:rotateY(180deg)}
+.f{position:absolute;inset:0;padding:44px 16px 16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between;text-align:left;clip-path:polygon(18% 0,82% 0,100% 11%,100% 100%,0 100%,0 11%)}
+.f::before{content:"";position:absolute;top:12px;left:calc(50% - 7px);width:14px;height:14px;border-radius:50%;background:#000}
+.r{transform:rotateY(180deg)}
+.f b{font:400 clamp(27px,7.6vw,36px)/1.18 "Instrument Serif","Grandiflora One",serif;-webkit-text-stroke:.45px}
+.f small{font-size:15px;line-height:1.3}
+.r span{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid;padding-top:4px}.r i{font-style:normal;font-size:25px;line-height:1.3}
+.blue{background:var(--g),var(--blue);color:#fff}.gray{background:var(--g),#a9aaa8;color:var(--ink)}
+.hang:nth-child(even){top:38px}
+.hang:nth-child(1) b{font-size:clamp(58px,17vw,68px);line-height:.8;letter-spacing:-.03em}
+.hang:nth-child(3) .f:first-child b,.hang:nth-child(4) .f:first-child b{writing-mode:vertical-rl;align-self:flex-end;white-space:nowrap;font-size:27px;line-height:1.35}
+@media(min-width:1000px){#tags{flex-wrap:nowrap;margin-top:-90px}}
+</style>
+<section id="tags"></section>
+
+<style>
+#say2{padding-top:0;max-width:860px}
+#say2 h2{text-align:center;margin-bottom:36px}
+#say2 figure{position:relative;width:fit-content;max-width:min(86%,520px);margin:0 0 -8px;padding:18px 22px 16px;transition:rotate .4s,scale .4s}
+#say2 figure:nth-of-type(odd){rotate:-1.600deg}
+#say2 figure:nth-of-type(even){margin-left:auto;rotate:1.400deg}
+#say2 figure:hover,#say2 figure:active{rotate:0deg;scale:1.03;z-index:2}
+#say2 blockquote{margin:0;font-size:clamp(19px,3vw,24px);line-height:1.5;overflow-wrap:anywhere}
+#say2 figcaption{font-size:15px;margin-top:8px}
+</style>
+<section id="say2"><h2>베스트 댓글</h2>
+<figure class="p"><blockquote>이거 원필이가 쓴 건가요</blockquote><figcaption>260119</figcaption></figure>
+<figure class="blue"><blockquote>다음 내용까지 보니까 나 정말 미치겠네............. 진짜 여기 강사님 너무 앙큼해서 ㅁㅊ겠네요........ 아 데스크에서 일할걸..</blockquote><figcaption>영필 필테썰 2</figcaption></figure>
+<figure class="p"><blockquote>이거 너무 진짜같은데 온즈 님 설마 영케이아니죠? ㄷㄷㄷㄷㄷ</blockquote><figcaption>사랑일 수 있을 거 같아</figcaption></figure>
+<figure class="gray"><blockquote>찜닭은 내가 처리할게</blockquote><figcaption>찜닭 먹긴 글렀네</figcaption></figure>
+<figure class="p"><blockquote>여기 진짜 맛집이네요</blockquote><figcaption>영필 필테썰 1</figcaption></figure>
+</section>
+
+<style>
+#pick{padding-top:0;text-align:center}
+#pick>p{margin:0 0 28px;font-size:20px}
+#sheet{max-width:660px;margin:auto;rotate:-1deg;padding-top:clamp(40px,7vw,64px)}
+#sheet h2{font-size:clamp(38px,8vw,64px);padding:0 16px}
+#sheet small{display:block;margin-top:12px;font-size:16px}
+#sheet blockquote{margin:clamp(28px,5vw,44px) clamp(24px,9vw,76px) clamp(36px,6vw,56px);text-align:left;font-size:17px;line-height:2}
+#keys{position:relative;display:flex;height:clamp(128px,24vw,170px);border-top:3px solid var(--ink)}
+#keys button{flex:1;border-right:1px solid var(--ink);background:linear-gradient(#fff0 80%,#0001)}
+#keys button:nth-child(10){border-right:0}
+#keys button:active,#keys button.hit{background:#d9d9d4}
+#keys .bk{position:absolute;top:0;width:6.4%;height:60%;margin-left:-3.2%;background:var(--ink);border:0}
+#keys .bk:active,#keys .bk.hit{background:var(--red)}
+</style>
+<section id="pick"><p>작가가 뽑은 최애글</p>
+<div id="sheet" class="p"><h2>사랑하기 때문에</h2><small>2026. 6. 8.</small>
+<blockquote>나는 태어날 적부터 어른들이 성경책 주구장창 읽어주는 모태신앙이어가지구, 학교 끝나면 축구하자는 놈들 다 버리고 교회가서 피아노 치구 그랬거든요. 악보도 죄다 하느님을 위한 곡이었구. 어머니가 피아노학원을 하셔가지구... 사내놈이 손도 쪼구만하거든요 내가. 근데 피아노 배워서 일요일마다 찬양곡 부르는 사람들 앞에서 피아노 치구 그랬어요. 교회일 끝나면 누나들이 날 어찌나 예뻐했는지 맨날 빵이랑 아이스께끼 잔뜩 사가지구 와서 나 나눠주구. 그러면 좋다구 먹구. 어렸을 때는 지금이랑 다르게 좀 통통했걸랑요. 누나들은 그래두 나 잘생겼다고 맨날 추켜세워줬어요.</blockquote>
+<div id="keys" role="group" aria-label="누르면 소리 나는 건반"></div></div>
+<p class="hint" style="margin:22px 0 0;font-size:15px">건반을 누르면 소리가 나요.</p>
+</section>
+
+<style>
+#fan{overflow:clip;max-width:none;text-align:center}
+#st{position:relative;height:470px;margin-top:26px;touch-action:pan-y}
+.c{position:absolute;left:calc(50% - 82px);top:50px;width:164px;height:350px;padding:14px 16px 40px;transform-origin:50% 328px;transition:transform .7s cubic-bezier(.2,.9,.25,1),background .3s;text-align:left;color:var(--wine);background:#f8e8e5c4;overflow:hidden;box-shadow:0 0 0 .5px #0003}
+.c.on{background:var(--g),#f3f3ef}
+.c b{position:absolute;left:16px;top:16px;font:400 74px/.9 "Instrument Serif","Grandiflora One",serif}
+.c small{position:absolute;right:16px;top:16px;font-size:16px;line-height:1}
+.c dl,.c .d{position:absolute;left:16px;right:16px;bottom:44px;border:0;color:#fff;font-size:16px;opacity:0;transition:opacity .3s}
+.c.on .d{opacity:1}.c .d span{display:flex;justify-content:space-between;line-height:1.5}
+.c i{position:absolute;left:0;right:0;bottom:0;background:var(--wine);opacity:.35}.c.on i{opacity:1}
+.c i::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:12px;margin-bottom:-1px;background:var(--wine);-webkit-mask:var(--w) 0 0/41px 12px;mask:var(--w) 0 0/41px 12px;--w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 41 12' preserveAspectRatio='none'%3E%3Cpath d='M0 12V6Q10 -4 20.500 6T41 6V12Z'/%3E%3C/svg%3E")}
+#pin{position:absolute;z-index:50;left:calc(50% - 7px);top:371px;width:14px;height:14px;border-radius:50%;background:#000;box-shadow:0 0 0 4px #b9bbb9;pointer-events:none}
+#nav{display:flex;justify-content:center;align-items:center;gap:20px;font-size:18px}
+#nav button{min-width:72px;height:44px;border:1px solid #777;border-radius:22px}
+</style>
+<section id="fan"><p style="margin:0 0 10px;font-size:20px">2026년의 연재작</p><h2>선의열매</h2><p class="hint">1월 5일부터 11월 28일까지, 외전까지 열세 편</p>
+<div id="st"><span id="pin"></span></div>
+<div id="nav"><button id="pv" type="button">이전</button><span id="now" aria-live="polite">1화</span><button id="nx" type="button">다음</button></div>
+</section>
+
+<style>
+#ask{padding-top:0;text-align:center;overflow:clip}
+#ask h2{font-size:clamp(32px,6vw,54px);line-height:1.25}
+#card{max-width:820px;margin:36px auto 0;rotate:.6deg;text-align:left}
+#pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--ink);border-bottom:1px solid var(--ink)}
+#pk button{position:relative;min-height:104px;padding:13px 14px;background:var(--g),var(--paper);text-align:left;display:flex;align-items:flex-start;font-size:18px;line-height:1.35}
+#pk button::after{content:"Onz";position:absolute;right:10px;bottom:9px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;font:italic 25px/1 "Instrument Serif",serif;opacity:0;transform:scale(1.9) rotate(20deg);transition:transform .22s cubic-bezier(.3,1.5,.5,1),opacity .1s}
+#pk button[aria-pressed=true]::after{opacity:1;transform:rotate(-13deg)}
+#pk button:focus-visible{z-index:1;outline-offset:-3px}
+#res{padding:22px clamp(18px,4vw,32px) 26px}
+#msg{margin:0;font-size:17px;min-height:3.4em}
+#send{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:16px;background:var(--blue);color:#fff;text-decoration:none;font-size:18px}
+#pk button:last-child{grid-column:span 2}
+@media(max-width:640px){#pk{grid-template-columns:repeat(2,minmax(0,1fr))}#pk button{min-height:98px}#pk button::after{width:46px;height:46px;font-size:21px;right:8px;bottom:7px}}
+</style>
+<section id="ask"><h2>여러분들이 가장 재밌게<br>읽은 글은 뭐였나요?</h2>
+<p class="hint">좋았던 글을 눌러 도장을 찍어주세요.</p>
+<div id="card" class="p"><div id="pk"></div>
+<div id="res"><p id="msg" aria-live="polite">아직 고른 글이 없어요.</p>
+<a id="send" href="https://www.postype.com/@onzsyp" target="_blank" rel="noopener">복사해서 포스타입 댓글로 알려주기</a></div></div>
+</section>
+
+<style>
+#mail{position:relative;max-width:660px;scroll-margin-top:20px}
+#fold{position:relative;z-index:2;display:grid;grid-template-rows:0fr;visibility:hidden;width:calc(100% - 28px);margin:auto;transition:grid-template-rows 1.2s cubic-bezier(.3,.8,.3,1) .4s,visibility 0s 1.600s}
+#fold>div{overflow:hidden}
+#paper{padding:44px clamp(22px,8vw,72px) 170px;font-size:17px;line-height:2}
+#paper p{margin:0 0 1.700em}
+#env{display:block;position:relative;width:100%;aspect-ratio:8/5;transition:margin 1s .4s}
+#env svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#env .fr{z-index:3}#env .fl{z-index:4;transform-origin:50% 0;transition:transform .55s,z-index 0s .27s}#env .se{z-index:5;transition:transform .5s,opacity .25s;transform-origin:50% 56%}
+#env:hover .se{transform:rotate(-14deg)}
+#mail.on #fold{grid-template-rows:1fr;visibility:visible;transition-delay:.4s,0s}
+#mail.on #env{margin-top:-130px}
+#mail.on .fl{transform:scaleY(-1);z-index:1}#mail.on .se{opacity:0;transform:rotate(90deg) scale(.6)}
+#mail+*{text-align:center;padding:0 16px 64px;color:#a5a5a0;font-size:14px}
+#tip{text-align:center;margin-top:20px}
+</style>
+<section id="mail">
+<div id="fold"><div><div id="paper" class="p">
+<p>영필과 함께한 2026년에는 영현이와 원필이는 당연하고 저의 덕질과 글쓰기가 외롭지 않게 응원해주시고 곁에 있어준 독자분들과 옹심이들이 있어서 더 가치 있었던 거 같아요. 여러모로 큰 성장을 할 수 있었던 2026년이었습니다. 지금도 바빠서 눈 돌릴 틈도 없지만, 여유를 빌려서 얼른 또 재밌는 글을 들고 오고 싶어요.</p>
+<p>멤버십은 현재 추가 인원을 닫아놓은 상태고 제가 1월 중으로 밀린 글 업로드와 함께 앞으로의 방향을 말씀드릴 예정입니다. (멤버십은 추후 방향 설명과 함께 정돈할 예정이라 받지 않는 점 양해 부탁드립니다)</p>
+<p>정말 편히 잠들 새도 없이 바빴던 연말이었습니다. 연초에도 그럴 거 같지만… 최대한 바쁜 일을 마무리하고 자리를 잡아보겠어요. 저는 쭉 영필과 함께 글을 쓸 테니까요.</p>
+<p>여하튼… 다들 무언가라도 기억에 남는 2026년이었나요? 그게 좋은 기억이든, 나쁜 기억이든, 이제는 과거로 다듬어두고 다가올 2027년을 향해 새롭게 도약해봐요.</p>
+<p>항상 행복하고, 건강하고, 즐거운 일만 가득했으면 좋겠습니다. 진심으로요. 영현이와 원필이와 데이식스를 사랑하는 만큼 아낍니다! 27년에도 행운을 빌어요.</p>
+</div></div></div>
+<button id="env" type="button" aria-expanded="false" aria-controls="fold" aria-label="편지 열기">
+<svg viewBox="0 0 640 400" aria-hidden="true"><path d="M0 0H640V400H0Z" fill="#1b3fe0"/></svg>
+<svg class="fl" viewBox="0 0 640 400" aria-hidden="true"><path d="M0 0H640C560 40 520 210 420 214C370 216 360 236 320 236S270 216 220 214C120 210 80 40 0 0Z" fill="#dcdcd7"/></svg>
+<svg class="fr" viewBox="0 0 640 400" aria-hidden="true"><path d="M0 0C80 40 120 196 220 200C270 202 280 222 320 222S370 202 420 200C520 196 560 40 640 0V400H0Z" fill="#f1f1ed"/><g font-family="Instrument Serif,Gowun Batang,serif" fill="#0d0d0d" font-size="21"><text x="26" y="350">방파제에서</text><text x="26" y="376">온즈</text><text x="614" y="350" text-anchor="end">읽어주신 분들께</text><text x="614" y="376" text-anchor="end">2026. 12. 31.</text></g></svg>
+<svg class="se" viewBox="0 0 640 400" aria-hidden="true"><circle cx="320" cy="224" r="52" fill="#e3262e"/><text x="320" y="239" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="46" fill="#fff">Onz</text></svg>
+</button>
+<p class="hint" id="tip">봉투를 눌러주세요.</p>
+</section>
+<footer>포스타입 방파제, 2026년 12월 31일 저녁 기준</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('tr').innerHTML=[['260119','44,973'],['찜닭 먹긴 글렀네','18,149'],['선의 열매 5','17,200'],['260119','19,432'],['사랑일 수 있을 거 같아','27,939'],['사랑하기 때문에','21,179'],['나의 무심한 다정에게 1','19,278'],['영필 필테썰 4','28,260'],['뉴욕영필썰','35,609'],['나의 무심한 다정에게 1','30,674'],['비계썰 백업 2','41,984'],['환승연애 EP.01','21,334']].map(([t,v],i)=>`<li><span>${i+1}</span><span>${t}</span><span>${v}</span></li>`).join('');
+
+const lp=$('lp');let rot=0,from=null,moved=0;
+const ang=e=>{const r=lp.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI};
+const turn=d=>{rot=d;lp.style.transform=`rotate(${d}deg)`};
+lp.addEventListener('pointerdown',e=>{lp.style.animation='none';lp.classList.remove('back');from=ang(e);moved=0;turn(rot%360);lp.setPointerCapture(e.pointerId)});
+lp.addEventListener('pointermove',e=>{if(from===null)return;const a=ang(e);let d=a-from;if(d>180)d-=360;if(d<-180)d+=360;from=a;moved+=Math.abs(d);turn(rot+d)});
+const rest=()=>{if(from===null)return;from=null;if(moved>3){lp.classList.add('back');turn(Math.round(rot/360)*360)}};
+lp.addEventListener('pointerup',rest);lp.addEventListener('pointercancel',rest);
+lp.addEventListener('click',()=>{if(moved>3){moved=0;return}lp.style.animation='none';lp.classList.add('back');void lp.offsetWidth;turn(Math.round(rot/360)*360+360)});
+
+$('tags').innerHTML=[['260119','1. 19.','20,582',489,28,'p'],['영필<br>필테썰 2','5. 30.','11,458',225,15,'blue'],['사랑일 수<br>있을 거 같아','5. 5.','11,265',442,23,'p'],['찜닭 먹긴<br>글렀네','1. 30.','10,929',212,13,'gray'],['영필<br>필테썰 1','5. 12.','9,242',306,22,'p']].map(([t,d,v,l,c,k],i)=>`<div class="hang" style="animation-delay:-${i*1.3}s"><button class="tag" type="button" aria-pressed="false" aria-label="${t.replace('<br>',' ')}, 조회 ${v}, 좋아요 ${l}, 댓글 ${c}"><span class="f ${k}"><b>${t}</b><small>2026. ${d}</small></span><span class="f r ${k}"><small>${t.replace('<br>',' ')}</small><span style="margin-top:auto">조회<i>${v}</i></span><span>좋아요<i>${l}</i></span><span>댓글<i>${c}</i></span></span></button></div>`).join('');
+$('tags').addEventListener('click',e=>{const t=e.target.closest('.tag');if(t)t.setAttribute('aria-pressed',t.getAttribute('aria-pressed')!=='true')});
+
+const S=[['1. 5.',7153,328,28],['1. 8.',5930,275,30],['1. 15.',6820,266,27],['1. 27.',7042,275,26],['3. 1.',5124,204,22],['3. 15.',5289,208,18],['3. 31.',5709,207,18],['9. 5.',3308,147,14],['9. 13.',2609,169,14],['11. 5.',2325,135,18],['11. 10.',2133,144,26],['11. 13.',3376,179,21],['11. 28.',3516,163,30]];
+const nm=i=>i<12?i+1+'화':'외전',st=$('st');let cur=0;
+st.insertAdjacentHTML('beforeend',S.map(([d,v,l,c],i)=>`<button class="c" type="button" data-i="${i}" aria-label="${nm(i)}, 조회 ${v}, 좋아요 ${l}, 댓글 ${c}"><i style="height:${130+v/7153*85}px"></i><b>${i<12?i+1:'외전'}</b><small>${d}</small><span class="d"><span>조회<em style="font-style:normal">${v.toLocaleString()}</em></span><span>좋아요<em style="font-style:normal">${l}</em></span><span>댓글<em style="font-style:normal">${c}</em></span></span></button>`).join(''));
+const cs=[...st.querySelectorAll('.c')];
+const go=n=>{cur=Math.max(0,Math.min(12,n));cs.forEach((c,i)=>{const d=i-cur;c.style.transform=d?`rotate(${Math.sign(d)*(9+72*Math.tanh((Math.abs(d)-1)/8))}deg)`:'translateY(-14px)';c.style.zIndex=20-Math.abs(d);c.classList.toggle('on',!d)});$('now').textContent=nm(cur)};
+let sx=null,s0=0,drag=0;
+st.addEventListener('pointerdown',e=>{sx=e.clientX;s0=cur;drag=0});
+st.addEventListener('pointermove',e=>{if(sx===null)return;const d=Math.round((sx-e.clientX)/34);if(d||drag){drag=1;if(s0+d!==cur)go(s0+d)}});
+for(const x of['pointerup','pointercancel','pointerleave'])st.addEventListener(x,()=>{sx=null});
+st.addEventListener('click',e=>{const c=e.target.closest('.c');if(c&&!drag)go(+c.dataset.i);drag=0});
+$('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);go(4);
+
+const W=[['도',60],['레',62],['미',64],['파',65],['솔',67],['라',69],['시',71],['높은 도',72],['높은 레',74],['높은 미',76]],K=[[1,61],[2,63],[4,66],[5,68],[6,70],[8,73],[9,75]];
+$('keys').innerHTML=W.map(([n,m])=>`<button type="button" data-m="${m}" aria-label="${n}"></button>`).join('')+K.map(([p,m])=>`<button type="button" class="bk" data-m="${m}" style="left:${p*10}%" aria-label="검은건반 ${m}"></button>`).join('');
+const pk=$('pk'),ms=$('msg'),KEY='onz-pick';let mine=[];
+try{mine=JSON.parse(localStorage.getItem(KEY))||[]}catch{}
+pk.innerHTML=['영필 차남X형수썰','이런 건 처음이라','영필 환승연애','영필 권태기썰','뉴욕영필썰','나의 무심한 다정에게','형은 장가 못가!','영필 캠게 엠티썰','비계썰 백업','영필 캠게썰 外','소아과X싱글대디썰','아가멤논','선의열매','260119','찜닭 먹긴 글렀네','사랑일 수 있을 거 같아','영필 필테썰','사랑하기 때문에','불온한 명명법'].map(t=>`<button type="button" aria-pressed="false">${t}</button>`).join('');
+const pb=[...pk.children],show=()=>{pb.forEach(b=>b.setAttribute('aria-pressed',mine.includes(b.textContent)));ms.textContent=mine.length?'내가 고른 글: '+mine.join(', '):'아직 고른 글이 없어요.'};
+mine=mine.filter(t=>pb.some(b=>b.textContent===t));show();
+pk.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.textContent;mine=mine.includes(t)?mine.filter(v=>v!==t):[...mine,t];show();try{localStorage.setItem(KEY,JSON.stringify(mine))}catch{}});
+$('send').addEventListener('click',e=>{if(!mine.length){e.preventDefault();ms.textContent='먼저 글을 하나 이상 골라주세요.';return}
+ const t='가장 재밌게 읽은 글: '+mine.join(', ');
+ (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{ms.textContent='복사했어요. 포스타입 댓글 창에 붙여넣어 주세요.'},()=>{ms.textContent='자동 복사가 안 됐어요. 직접 복사해주세요. '+t})});
+let ac=null;
+$('keys').addEventListener('click',e=>{const k=e.target.closest('button');if(!k)return;
+ k.classList.add('hit');setTimeout(()=>k.classList.remove('hit'),180);
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();const t=ac.currentTime,f=440*2**((k.dataset.m-69)/12);
+ [[1,.26,1.8],[2,.09,1.1],[3,.04,.7],[4,.02,.4]].forEach(([h,v,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.type=h===1?'triangle':'sine';o.frequency.value=f*h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)})}catch{}
+});
+
+const mail=$('mail'),env=$('env');
+env.addEventListener('click',()=>{const on=mail.classList.toggle('on');env.setAttribute('aria-expanded',on);env.setAttribute('aria-label',on?'편지 넣기':'편지 열기');$('tip').textContent=on?'다시 누르면 편지가 들어가요.':'봉투를 눌러주세요.';mail.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})});
+}
+</script>
+</body></html>
